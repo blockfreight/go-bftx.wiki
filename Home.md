@@ -1,6 +1,4 @@
-# Home
-
-Welcome to the Blocfreight™ go-bftx wiki pages.
+Welcome to the Blockfreight™ go-bftx wiki pages.
 
 * For the API reference and developer documentation head over to the auto generated [GoDoc](https://godoc.org/github.com/blockfreight/go-bftx) documentation.
 
